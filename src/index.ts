@@ -55,7 +55,7 @@ Wait, what? How did \`totalTokens\` decrease between the messages? Surely, it sh
 
 Where did the tokens go?
 
-The reason is that, as stated earlier, \`outputTokens\` includes \`reasoningTokens\`! An important insight here is that even thought he model used reasoning tokens,
+The reason is that, as stated earlier, \`outputTokens\` includes \`reasoningTokens\`! An important insight here is that even though the model used reasoning tokens,
 that does not mean that the reasoning has to be sent to the client!
 
 So that's the explanation -- if the model uses reasoning tokens, but sends an empty reasoning data part back, then the formula \`inputTokens\` + \`outputTokens\`
