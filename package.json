@@ -1,0 +1,16 @@
+{
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/gateway": "^1.0.32",
+    "ai": "^5.0.59",
+    "dotenv": "^17.2.3",
+    "tokenlens": "2.0.0-alpha.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
